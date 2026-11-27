@@ -10,7 +10,7 @@
 // Edit this list to select the q for the fields Fq to run over
 TestParams := [9,11,13,16,17,19,23];
 // Results[q] = <field, full tuples, split count, PGL3 representatives,
-//               component labels, isomorphism representatives, models>.
+//               component labels, isomorphism representatives, models>
 Results := AssociativeArray();
 for Q in [1..#TestParams] do
     q:=TestParams[Q];
@@ -67,7 +67,7 @@ for Q in [1..#TestParams] do
     // ExcludedUpTo[1] = {} (nothing excluded before processing U[1])
     // ExcludedUpTo[ii+1] = ExcludedUpTo[ii] union orbit of U[ii]
     ExcludedUpTo := [];
-    excl := AllPtsSet diff AllPtsSet;  // Empty, with the correct point universe.
+    excl := AllPtsSet diff AllPtsSet;  // Empty, with the correct point universe
     Append(~ExcludedUpTo, excl);
     for ii in [1..#U] do
         excl join:= Orbits[ii];
@@ -376,7 +376,7 @@ for Q in [1..#TestParams] do
     ///////////////////////////////////////////////
     // QUADRATIC TRANSFORMATION
     sigma := function(q) return [q[2]*q[3], q[1]*q[3], q[1]*q[2]]; end function;
-    function ApplyCremona(T, trip, k)   // quadratic transformation at a triple of the 7 points
+    function ApplyCremona(T, trip, k)   // Quadratic transformation at a triple of the 7 points
         a:=trip[1]; b:=trip[2]; c:=trip[3];
         A := Matrix(k,3,3,[T[a][1],T[b][1],T[c][1],
         T[a][2],T[b][2],T[c][2],

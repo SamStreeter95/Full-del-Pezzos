@@ -1,4 +1,4 @@
-// Magma: load "verify_full_models.m";
+// Magma: load "VerifyFullModels.m";
 // Independent verification of the five equations in Theorem 1.3.
 // This checks the representatives, not the exhaustive count of isomorphism classes.
 // Internally the equation is always w^2 + A*w + B = 0 (so B = -f in odd characteristic).
